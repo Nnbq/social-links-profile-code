@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/Nnbq/social-links-profile-code)
-- Live Site URL: [Add live site URL here](https://nnbq.github.io/social-links-profile-code/)
+- Solution URL: [GitHub repository](https://github.com/Nnbq/social-links-profile-code)
+- Live Site URL: [GitHub Pages](https://nnbq.github.io/social-links-profile-code/)
 
 ## My process
 
@@ -48,7 +48,7 @@ Users should be able to:
 
 ### What I learned
 
-
+- I learned how to load a custom font locally with `@font-face`:
 ```css
 @font-face {
   font-family: 'Inter';
